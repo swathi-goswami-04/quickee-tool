@@ -1,4 +1,4 @@
-# Thought process (rewrite in your own words before submitting)
+# Thought process 
 
 **Direction.** A store for salvaged space junk. Hazard-tape header, hard offset shadows, bold type, electric blue + signal orange. Chosen to avoid the generic rounded-card dashboard look.
 
