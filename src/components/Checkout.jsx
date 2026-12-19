@@ -3,6 +3,7 @@ import {BANKS} from '../data/banks'
 import {PRODUCTS} from '../data/products'
 import {useStore} from '../store/StoreContext'
 import {fmt} from '../utils/format'
+import Num from './Num'
 import {brand, COD_LIMIT, validatePayment} from '../utils/payment'
 
 const ADDRS = ['Home – 14, Lake View Road, Adyar, Chennai 600020', 'Work – 7, Tech Park Road, Taramani, Chennai 600113']
@@ -70,7 +71,7 @@ export default function Checkout({go, onPaid}) {
             <div><span>Items ({count})</span><span>{fmt(t.s)}</span></div>
             <div><span>Coupon discount</span><span className="g">{t.cd ? '−' + fmt(t.cd) : '–'}</span></div>
             <div><span>Delivery</span><span>{t.del ? fmt(t.del) : 'Free'}</span></div>
-            <div className="tot"><span>Amount payable</span><span>{fmt(t.pay)}</span></div></div>
+            <div className="tot"><span>Amount payable</span><span><Num v={t.pay} /></span></div></div>
           <div className="paybar"><button className="btn" disabled={!v.ok || busy} onClick={submit}>{busy ? 'Processing…' : 'Pay ' + fmt(t.pay)}</button>
             <p className="lock">🔒 Mock payment. No real money moves.</p></div>
         </div>
