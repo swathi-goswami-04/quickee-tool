@@ -2,7 +2,7 @@
 
 A five-screen mocked shopping flow: product listing → bag → coupons → checkout → success. No backend; payments are fully mocked.
 
-**Live:** _add your Vercel/Netlify link_  ·  **Video:** _add link_
+**Live:**  https://tranquil-croquembouche-ee4b45.netlify.app/
 
 ## Run it
 ```bash
